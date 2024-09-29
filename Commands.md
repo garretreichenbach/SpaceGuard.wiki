@@ -1,0 +1,2 @@
+* **/get_player_data, /pd:** Display the mod's stored data on a player. (Admin Only)
+* **/global_ban, /gban:** Bans a player based on their username, account name, IP, and HID as well as any alts they might have. (Admin Only)
